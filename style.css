@@ -58,8 +58,8 @@
 }
 
 .common-btn-1 {
-    height: 35px;
-    width: 132px;
+    height: 46px;
+    width: 150px;
     padding: 10px;
     border: none;
     outline: none;
@@ -135,10 +135,14 @@
     gap: 32px;
 }
 
-.speakers-container img {
+.speakers-card {
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.speakers-card img {
     width: 100%;
-    border-top-right-radius: 10px;
-    border-top-left-radius: 10px;
     display: block;
     object-fit: cover;
 }
@@ -163,8 +167,108 @@
     font-size: 14px;
 }
 
-.speaker-card {
-    border: 1px solid #dddddd;
+.pricing-section{
+    width:100%;
+    padding:90px 0;
+    background:#fff;
+    text-align:center;
+}
+
+.pricing-section h2{
+    font-size:48px;
+    margin-bottom:8px;
+}
+
+.subtitle{
+    color:#575757;
+    margin-bottom:18px;
+}
+
+.pricing-container{
+    max-width:1320px;
+    margin:0 auto;
+    display:flex;
+    justify-content:center;
+    gap:28px;
+}
+
+.p-card{
+    flex: 1;
+    border:1px solid #ddd;
+    border-radius:10px;
+    padding:28px;
+    text-align:left;
+    display:flex;
+    flex-direction:column;
+}
+
+.plan{
+    color: #888888;
+    font-size:12px;
+    font-weight:bold;
+}
+
+.p-card h1{
+    margin:10px 0;
+    font-weight: bold;
+    font-size:48px;
+}
+
+.p-card small{
+    color:#666;
+}
+
+.p-card hr{
+    margin: 20px 0;
+    border: .5px solid #E5E7EB;
+}
+
+.p-card ul{
+    list-style:none;
+    padding:0;
+    margin:0 0 30px;
+}
+
+.p-card ul li{
+    margin-bottom:10px;
+    color: #383636;
+    font-size:15px;
+}
+
+.p-card ul li::before{
+    content: "•";
+    color:#2563EB;
+    margin-right:8px;
+}
+
+.p-card button{
+    width:100%;
+    height:46px;
+    border:1px solid #2563EB;
+    border-radius:6px;
+    background:white;
+    color:#2563EB;
+    cursor:pointer;
+    transition: 0.3s;
+}
+
+.card-1 button:hover,
+.card-3 button:hover
+{
+    background:#2563EB;
+    color:white;
+}
+
+.card-2 button {
+    background:#2563EB;
+    color:#fff;
+}
+.card-2 {
+    background-color: #0D1B2A;
+    color: white;
+}
+.card-2 ul li{
+    color: rgb(147, 139, 139);
 }
 
 
