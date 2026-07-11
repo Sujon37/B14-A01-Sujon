@@ -77,6 +77,42 @@
 
 }
 
+.hero-section {
+    width: 100%;
+    aspect-ratio: 1551 / 786;
+    position: relative;
+    background-image: url(./assets/banner.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.hero-text {
+    position: absolute;
+    top: 17%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.hero-text h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.hero-text p{
+    font-size: .75rem;
+    font-weight: 0.25rem;
+}
+
+.hero-btn {
+    position: absolute;
+    bottom: 12%;
+    left: 50%;
+    transform: translateX(-50%);
+}
 
 
 
