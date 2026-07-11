@@ -1,0 +1,3 @@
+Hey! our mentor ask us to build a sub-section of a web page which part will be set between pricing and footer section. 
+Now I ask you to write that part as I recommend you. 
+Using HTML and CSS build overall analysis of Software dev, frontend dev, AI, Cloud computing, cyber security, you may add more. and also show all of this as percentage (use progress bar). you may add somthing more related to this section.
