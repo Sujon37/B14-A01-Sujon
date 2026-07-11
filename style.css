@@ -303,8 +303,200 @@
 }
 
 
+/* using AI */
+/* ===========================
+   AI COMPATIBILITY ANALYSIS
+=========================== */
 
+.ai-analysis{
+    width: 100%;
+    padding: 90px 0;
+    background: #F8FAFC;
+}
 
+.ai-container{
+    max-width: 1320px;
+    margin: 0 auto;
+}
 
+.ai-analysis h2{
+    text-align: center;
+    font-size: 2.8rem;
+    margin-bottom: 10px;
+    color: #111827;
+}
 
+.ai-subtitle{
+    text-align: center;
+    color: #6B7280;
+    font-size: 1rem;
+    max-width: 700px;
+    margin: 0 auto 60px;
+    line-height: 1.8;
+}
 
+.analysis-card{
+    background: #fff;
+    border-radius: 18px;
+    padding: 45px;
+    box-shadow: 0 15px 40px rgba(0,0,0,.08);
+}
+
+/* ===========================
+        Progress Bars
+=========================== */
+
+.skill{
+    margin-bottom: 30px;
+}
+
+.skill-title{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    font-size: 17px;
+    font-weight: 600;
+    color: #1F2937;
+}
+
+.progress{
+    width: 100%;
+    height: 15px;
+    background: #E5E7EB;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+.fill{
+    height: 100%;
+    border-radius: 50px;
+}
+
+/* Individual Progress Bars */
+
+.software{
+    width: 99%;
+    background: linear-gradient(90deg,#2563EB,#06B6D4);
+}
+
+.frontend{
+    width: 98%;
+    background: linear-gradient(90deg,#3B82F6,#60A5FA);
+}
+
+.ai{
+    width: 94%;
+    background: linear-gradient(90deg,#7C3AED,#A855F7);
+}
+
+.cloud{
+    width: 88%;
+    background: linear-gradient(90deg,#0EA5E9,#22D3EE);
+}
+
+.security{
+    width: 82%;
+    background: linear-gradient(90deg,#059669,#10B981);
+}
+
+/* ===========================
+      Overall Score
+=========================== */
+
+.overall{
+    margin-top: 70px;
+    text-align: center;
+}
+
+.overall h3{
+    font-size: 28px;
+    margin-bottom: 25px;
+    color: #111827;
+}
+
+.score-circle{
+    width: 180px;
+    height: 180px;
+    margin: 30px auto;
+
+    border-radius: 50%;
+
+    background: linear-gradient(135deg,#2563EB,#9333EA);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: white;
+    font-size: 48px;
+    font-weight: bold;
+
+    box-shadow: 0 15px 35px rgba(37,99,235,.35);
+}
+
+.overall h2{
+    margin-top: 25px;
+    color: #16A34A;
+    font-size: 2rem;
+}
+
+.recommend-title{
+    margin-top: 50px;
+    margin-bottom: 30px;
+    font-size: 1.7rem;
+    color: #111827;
+}
+
+/* ===========================
+    Recommendation Cards
+=========================== */
+
+.recommend-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+}
+
+.recommend-card{
+    background: #F8FAFC;
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid #E5E7EB;
+    text-align: center;
+    transition: .35s;
+}
+
+.recommend-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(0,0,0,.12);
+}
+
+.recommend-card h4{
+    margin: 18px 0 12px;
+    color: #111827;
+    font-size: 20px;
+}
+
+.recommend-card p{
+    color: #6B7280;
+    line-height: 1.7;
+    font-size: 15px;
+}
+
+/* Emoji/Icon */
+
+.recommend-card{
+    font-size: 42px;
+}
+
+.recommend-card h4,
+.recommend-card p{
+    font-size: initial;
+}
+
+/* Hover Border */
+
+.recommend-card:hover{
+    border-color: #2563EB;
+}
