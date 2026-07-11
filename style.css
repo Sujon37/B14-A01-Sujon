@@ -271,6 +271,39 @@
     color: rgb(147, 139, 139);
 }
 
+.footer-section {
+    width: 100%;
+    margin-top: 80px;
+    padding: 40px 0;
+    background-color: #0D1B2A;
+    color: #FFFFFF;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.copyright{
+    color: #8d9398;
+}
+
+.footer-social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-social a{
+    color: white;
+}
+
+.footer-links a{
+    text-decoration: none;
+    color: #8d9398;
+}
+
+
+
 
 
 
